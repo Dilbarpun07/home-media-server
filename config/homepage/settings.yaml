@@ -1,0 +1,19 @@
+---
+# For configuration options and examples, please see:
+# https://gethomepage.dev/configs/settings/
+
+title: Dilbar Home Server
+
+layout:
+  Media:
+    style: row
+    columns: 2
+  Automation:
+    style: row
+    columns: 3
+  Download:
+    style: row
+    columns: 2
+  Indexers:
+    style: row
+    columns: 2

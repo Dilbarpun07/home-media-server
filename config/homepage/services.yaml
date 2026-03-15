@@ -1,0 +1,39 @@
+---
+# For configuration options and examples, please see:
+# https://gethomepage.dev/configs/services/
+
+- Media:
+    - Jellyfin:
+        href: http://192.168.0.29:8096
+        icon: jellyfin
+
+    - Seerr:
+        href: http://192.168.0.29:5055
+        icon: overseerr
+
+- Automation:
+    - Sonarr:
+        href: http://192.168.0.29:8989
+        icon: sonarr
+
+    - Radarr:
+        href: http://192.168.0.29:7878
+        icon: radarr
+
+    - Bazarr:
+        href: http://192.168.0.29:6767
+        icon: bazarr
+
+- Download:
+    - qBittorrent:
+        href: http://192.168.0.29:8080
+        icon: qbittorrent
+
+- Indexers:
+    - Prowlarr:
+        href: http://192.168.0.29:9696
+        icon: prowlarr
+
+    - FlareSolverr:
+        href: http://192.168.0.29:8191
+        icon: mdi-cloud

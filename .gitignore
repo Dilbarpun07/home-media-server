@@ -1,0 +1,5 @@
+downloads/
+media/
+*.log
+*.tmp
+.env

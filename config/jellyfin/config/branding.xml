@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BrandingOptions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <LoginDisclaimer />
+  <CustomCss>@import url("https://cdn.jsdelivr.net/gh/DevilsDesigns/Jellyfin-DarkFlix-Theme/Darkflix-v5.1.css");
+@import url("https://cdn.jsdelivr.net/npm/jellyskin@latest/dist/main.css");
+
+#loginPage {
+background: url(https://images.unsplash.com/photo-1489599849927-2ee91cede3ba) no-repeat center center fixed;
+background-size: cover;
+}</CustomCss>
+  <SplashscreenEnabled>false</SplashscreenEnabled>
+</BrandingOptions>

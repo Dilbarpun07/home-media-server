@@ -1,0 +1,1074 @@
+{"level":"info","message":"Commit Tag: 94a70bb5fc9a4486857071a6fc048c8081fa7ca9","timestamp":"2026-03-15T04:58:09.108Z"}
+{"level":"info","message":"Starting Seerr version 3.1.0","timestamp":"2026-03-15T04:58:09.647Z"}
+{"label":"Settings Migrator","level":"debug","message":"Checking migration '0001_migrate_hostname.js'...","timestamp":"2026-03-15T04:58:10.598Z"}
+{"label":"Settings Migrator","level":"debug","message":"Checking migration '0002_migrate_apitokens.js'...","timestamp":"2026-03-15T04:58:10.599Z"}
+{"label":"Settings Migrator","level":"debug","message":"Checking migration '0003_emby_media_server_type.js'...","timestamp":"2026-03-15T04:58:10.601Z"}
+{"label":"Settings Migrator","level":"debug","message":"Checking migration '0004_migrate_region_setting.js'...","timestamp":"2026-03-15T04:58:10.601Z"}
+{"label":"Settings Migrator","level":"debug","message":"Checking migration '0005_migrate_network_settings.js'...","timestamp":"2026-03-15T04:58:10.602Z"}
+{"label":"Settings Migrator","level":"debug","message":"Checking migration '0006_remove_lunasea.js'...","timestamp":"2026-03-15T04:58:10.603Z"}
+{"label":"Settings Migrator","level":"debug","message":"Checking migration '0007_migrate_arr_tags.js'...","timestamp":"2026-03-15T04:58:10.604Z"}
+{"label":"Settings Migrator","level":"debug","message":"Migration '0007_migrate_arr_tags.js' has been applied.","timestamp":"2026-03-15T04:58:10.609Z"}
+{"label":"Settings Migrator","level":"debug","message":"Checking migration '0008_migrate_blacklist_to_blocklist.js'...","timestamp":"2026-03-15T04:58:10.609Z"}
+{"label":"Settings Migrator","level":"debug","message":"Migration '0008_migrate_blacklist_to_blocklist.js' has been applied.","timestamp":"2026-03-15T04:58:10.610Z"}
+{"label":"Notifications","level":"info","message":"Registered notification agents","timestamp":"2026-03-15T04:58:10.613Z"}
+{"label":"Server","level":"info","message":"Skipping starting the scheduled jobs as we have no Plex/Jellyfin/Emby servers setup yet","timestamp":"2026-03-15T04:58:10.615Z"}
+{"label":"Discover Slider","level":"info","message":"Creating built-in discovery slider","slider":{"enabled":true,"isBuiltIn":true,"order":0,"type":1},"timestamp":"2026-03-15T04:58:10.617Z"}
+{"label":"Discover Slider","level":"info","message":"Creating built-in discovery slider","slider":{"enabled":true,"isBuiltIn":true,"order":1,"type":2},"timestamp":"2026-03-15T04:58:10.628Z"}
+{"label":"Discover Slider","level":"info","message":"Creating built-in discovery slider","slider":{"enabled":true,"isBuiltIn":true,"order":2,"type":3},"timestamp":"2026-03-15T04:58:10.632Z"}
+{"label":"Discover Slider","level":"info","message":"Creating built-in discovery slider","slider":{"enabled":true,"isBuiltIn":true,"order":3,"type":4},"timestamp":"2026-03-15T04:58:10.637Z"}
+{"label":"Discover Slider","level":"info","message":"Creating built-in discovery slider","slider":{"enabled":true,"isBuiltIn":true,"order":4,"type":5},"timestamp":"2026-03-15T04:58:10.641Z"}
+{"label":"Discover Slider","level":"info","message":"Creating built-in discovery slider","slider":{"enabled":true,"isBuiltIn":true,"order":5,"type":6},"timestamp":"2026-03-15T04:58:10.645Z"}
+{"label":"Discover Slider","level":"info","message":"Creating built-in discovery slider","slider":{"enabled":true,"isBuiltIn":true,"order":6,"type":7},"timestamp":"2026-03-15T04:58:10.649Z"}
+{"label":"Discover Slider","level":"info","message":"Creating built-in discovery slider","slider":{"enabled":true,"isBuiltIn":true,"order":7,"type":8},"timestamp":"2026-03-15T04:58:10.653Z"}
+{"label":"Discover Slider","level":"info","message":"Creating built-in discovery slider","slider":{"enabled":true,"isBuiltIn":true,"order":8,"type":9},"timestamp":"2026-03-15T04:58:10.656Z"}
+{"label":"Discover Slider","level":"info","message":"Creating built-in discovery slider","slider":{"enabled":true,"isBuiltIn":true,"order":9,"type":10},"timestamp":"2026-03-15T04:58:10.660Z"}
+{"label":"Discover Slider","level":"info","message":"Creating built-in discovery slider","slider":{"enabled":true,"isBuiltIn":true,"order":10,"type":11},"timestamp":"2026-03-15T04:58:10.663Z"}
+{"label":"Discover Slider","level":"info","message":"Creating built-in discovery slider","slider":{"enabled":true,"isBuiltIn":true,"order":11,"type":12},"timestamp":"2026-03-15T04:58:10.666Z"}
+{"label":"Server","level":"info","message":"Server ready on port 5055","timestamp":"2026-03-15T04:58:10.817Z"}
+{"account":{"email":"dilbar","ip":"::ffff:192.168.0.105"},"label":"Auth","level":"warn","message":"Failed login attempt from user without admin permissions","timestamp":"2026-03-15T04:59:55.780Z"}
+{"ip":"::ffff:192.168.0.105","jellyfinUsername":"dilbarp","label":"API","level":"info","message":"Sign-in attempt from Jellyfin user with access to the media server; creating initial admin user for Seerr","timestamp":"2026-03-15T05:00:05.951Z"}
+{"label":"Jobs","level":"info","message":"Scheduled jobs loaded","timestamp":"2026-03-15T05:00:06.029Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"d72c5766-4070-4c26-af7d-129381311337","timestamp":"2026-03-15T05:00:25.183Z"}
+{"label":"Anime-List Sync","level":"info","message":"Downloading latest mapping file","timestamp":"2026-03-15T05:00:25.202Z"}
+{"label":"Anime-List Sync","level":"info","message":"Loading mapping file","timestamp":"2026-03-15T05:00:25.269Z"}
+{"label":"Anime-List Sync","level":"info","message":"Loaded 10530 AniDB items from mapping file","timestamp":"2026-03-15T05:00:25.540Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Full Scan Complete","timestamp":"2026-03-15T05:00:25.541Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"8f9ecc1c-95f0-4bce-ae28-6ffc9193ee83","timestamp":"2026-03-15T05:00:43.709Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process library: Movies","timestamp":"2026-03-15T05:00:43.719Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process library: Shows","timestamp":"2026-03-15T05:00:43.787Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Saved The Office","timestamp":"2026-03-15T05:00:45.180Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Saved Friends","timestamp":"2026-03-15T05:00:45.192Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Full Scan Complete","timestamp":"2026-03-15T05:00:49.194Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:01:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:02:00.026Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:03:00.026Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:04:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:05:00.011Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T05:05:00.015Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"dc6e7f40-9fdc-413b-a2ca-8707719d6f07","timestamp":"2026-03-15T05:05:00.015Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T05:05:00.019Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T05:05:00.068Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T05:05:00.136Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T05:05:04.137Z"}
+{"errorMessage":"Request failed with status code 404","label":"Image Cache","level":"debug","message":"Something went wrong caching image.","timestamp":"2026-03-15T05:05:29.414Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:06:00.021Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:07:00.027Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:08:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:09:00.026Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:10:00.025Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T05:10:00.029Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"76ffed65-86c9-48a5-82ae-11da6f64d79e","timestamp":"2026-03-15T05:10:00.030Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T05:10:00.035Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T05:10:00.074Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T05:10:00.118Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T05:10:04.124Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:11:00.028Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:12:00.025Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:13:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:14:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:15:00.013Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T05:15:00.016Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"3ce322f6-99f3-4492-9fc6-23cd6ec5078c","timestamp":"2026-03-15T05:15:00.017Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T05:15:00.020Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T05:15:00.053Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T05:15:00.083Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T05:15:04.089Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:16:00.023Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:17:00.024Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:18:00.029Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:19:00.006Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:20:00.023Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T05:20:00.026Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"20520a14-e415-4b5f-807f-cb3d8cd12cbc","timestamp":"2026-03-15T05:20:00.027Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T05:20:00.030Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T05:20:00.064Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T05:20:00.093Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T05:20:04.098Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:21:00.022Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:22:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:23:00.023Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:24:00.024Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:25:00.020Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T05:25:00.022Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"7efc2fc4-d44f-4562-8e9d-7dcb570abc28","timestamp":"2026-03-15T05:25:00.022Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T05:25:00.026Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T05:25:00.069Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T05:25:00.112Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T05:25:04.117Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:26:00.023Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:27:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:28:00.024Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:29:00.025Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:30:00.022Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T05:30:00.025Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"f2f03520-6e43-498d-9f3f-19c6e4580f95","timestamp":"2026-03-15T05:30:00.025Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T05:30:00.028Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T05:30:00.062Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T05:30:00.099Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T05:30:04.105Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:31:00.023Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:32:00.023Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:33:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:34:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:35:00.008Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T05:35:00.011Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"415cfebd-a486-4b25-86c5-2057a26c7a3a","timestamp":"2026-03-15T05:35:00.011Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T05:35:00.015Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T05:35:00.050Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T05:35:00.083Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T05:35:04.088Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:36:00.023Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:37:00.003Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:38:00.024Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:39:00.025Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:40:00.022Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T05:40:00.025Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"8bf0c2dd-b500-400a-9691-29cb15d4ebc4","timestamp":"2026-03-15T05:40:00.025Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T05:40:00.028Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T05:40:00.066Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T05:40:00.098Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T05:40:04.103Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:41:00.022Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:42:00.020Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:43:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:44:00.021Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:45:00.022Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T05:45:00.025Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"c8d1218e-e377-4b28-ba08-fc0e9b8c9773","timestamp":"2026-03-15T05:45:00.025Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T05:45:00.029Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T05:45:00.068Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T05:45:00.099Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T05:45:04.103Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:46:00.021Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:47:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:48:00.021Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:49:00.021Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:50:00.021Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T05:50:00.023Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"ba324a93-8e4c-496b-ba20-5188db03149a","timestamp":"2026-03-15T05:50:00.023Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T05:50:00.027Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T05:50:00.066Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T05:50:00.107Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T05:50:04.112Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:51:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:52:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:53:00.022Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:54:00.021Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:55:00.015Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T05:55:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"c97fa664-44f7-4b44-b8d9-6d497b89a166","timestamp":"2026-03-15T05:55:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T05:55:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T05:55:00.054Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T05:55:00.085Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T05:55:04.090Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:56:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:57:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:58:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T05:59:00.021Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:00:00.016Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T06:00:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"208f0a9f-d22e-45a6-b817-d1161c86b3e7","timestamp":"2026-03-15T06:00:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T06:00:00.022Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T06:00:00.056Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T06:00:00.087Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T06:00:04.092Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:01:00.021Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:02:00.020Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:03:00.022Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:04:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:05:00.020Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T06:05:00.023Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"62e71394-ce3f-48bc-87cf-ba1083e9509e","timestamp":"2026-03-15T06:05:00.023Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T06:05:00.026Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T06:05:00.061Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T06:05:00.105Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T06:05:04.109Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:06:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:07:00.022Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:08:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:09:00.022Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:10:00.019Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T06:10:00.022Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"986a83ae-15ad-42d9-a434-5eb7f596ec61","timestamp":"2026-03-15T06:10:00.022Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T06:10:00.026Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T06:10:00.060Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T06:10:00.098Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T06:10:04.102Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:11:00.021Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:12:00.020Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:13:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:14:00.020Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:15:00.007Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T06:15:00.010Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"c9e3aa2d-1545-4030-b17f-d986daef2c31","timestamp":"2026-03-15T06:15:00.010Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T06:15:00.013Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T06:15:00.049Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T06:15:00.082Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T06:15:04.088Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:16:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:17:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:18:00.022Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:19:00.003Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:20:00.020Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T06:20:00.022Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"43aeda76-fae3-4704-a19e-59b8f3ec3fb3","timestamp":"2026-03-15T06:20:00.023Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T06:20:00.026Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T06:20:00.061Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T06:20:00.089Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T06:20:04.093Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:21:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:22:00.020Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:23:00.021Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:24:00.020Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:25:00.020Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T06:25:00.022Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"eba1358c-7745-4d8a-9a2c-bb89bfdc9288","timestamp":"2026-03-15T06:25:00.022Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T06:25:00.025Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T06:25:00.062Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T06:25:00.090Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T06:25:04.095Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:26:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:27:00.020Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:28:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:29:00.010Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:30:00.021Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T06:30:00.024Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"dc58edad-9a9f-4d93-a780-1eb3156c0eb0","timestamp":"2026-03-15T06:30:00.024Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T06:30:00.027Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T06:30:00.061Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T06:30:00.090Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T06:30:04.095Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:31:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:32:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:33:00.021Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:34:00.020Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:35:00.019Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T06:35:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"42aa82dc-d999-4185-9669-dfb4ee7f0d3f","timestamp":"2026-03-15T06:35:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T06:35:00.024Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T06:35:00.063Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T06:35:00.090Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T06:35:04.096Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:36:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:37:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:38:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:39:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:40:00.019Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T06:40:00.022Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"ed464d1b-5913-4331-87fb-56e572a81582","timestamp":"2026-03-15T06:40:00.022Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T06:40:00.025Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T06:40:00.058Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T06:40:00.088Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T06:40:04.094Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:41:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:42:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:43:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:44:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:45:00.013Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T06:45:00.015Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"eee4aa2f-f872-4a11-96ba-e373737ee495","timestamp":"2026-03-15T06:45:00.015Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T06:45:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T06:45:00.051Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T06:45:00.081Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T06:45:04.087Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:46:00.003Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:47:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:48:00.006Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:49:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:50:00.018Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T06:50:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"971cac81-12e6-4a13-81e8-1654c60dea0c","timestamp":"2026-03-15T06:50:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T06:50:00.024Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T06:50:00.056Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T06:50:00.084Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T06:50:04.088Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:51:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:52:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:53:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:54:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:55:00.020Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T06:55:00.023Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"9a587fcd-be47-4fdf-a328-5dd56968e44c","timestamp":"2026-03-15T06:55:00.023Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T06:55:00.027Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T06:55:00.062Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T06:55:00.091Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T06:55:04.095Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:56:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:57:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:58:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T06:59:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:00:00.020Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T07:00:00.022Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"63b1f852-16c7-4374-8ce1-6612d8137fc6","timestamp":"2026-03-15T07:00:00.022Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T07:00:00.026Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T07:00:00.060Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T07:00:00.090Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T07:00:04.094Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:01:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:02:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:03:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:04:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:05:00.011Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T07:05:00.012Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"910c57f0-8caa-4773-a5d9-2364b2a1a4f6","timestamp":"2026-03-15T07:05:00.012Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T07:05:00.015Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T07:05:00.053Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T07:05:00.084Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T07:05:04.090Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:06:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:07:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:08:00.020Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:09:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:10:00.018Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T07:10:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"665f0d5a-feb6-4510-91c9-2d91acc7d71c","timestamp":"2026-03-15T07:10:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T07:10:00.025Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T07:10:00.063Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T07:10:00.096Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T07:10:04.102Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:11:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:12:00.020Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:13:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:14:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:15:00.014Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T07:15:00.017Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"4420863f-e193-43bc-94b8-9e7016fe7fa8","timestamp":"2026-03-15T07:15:00.017Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T07:15:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T07:15:00.057Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T07:15:00.087Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T07:15:04.091Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:16:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:17:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:18:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:19:00.013Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:20:00.018Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T07:20:00.020Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"4b09f2fa-521d-45db-a9e3-cdc44e2721e3","timestamp":"2026-03-15T07:20:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T07:20:00.024Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T07:20:00.058Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T07:20:00.089Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T07:20:04.093Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:21:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:22:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:23:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:24:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:25:00.018Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T07:25:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"5f1d3f14-98e4-4ff3-b3ce-13391643d9c8","timestamp":"2026-03-15T07:25:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T07:25:00.025Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T07:25:00.060Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T07:25:00.100Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T07:25:04.104Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:26:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:27:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:28:00.011Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:29:00.011Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:30:00.013Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T07:30:00.016Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"ea3121c3-79b9-4c1c-83a9-790ca623ff91","timestamp":"2026-03-15T07:30:00.016Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T07:30:00.019Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T07:30:00.052Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T07:30:00.085Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T07:30:04.089Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:31:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:32:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:33:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:34:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:35:00.017Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T07:35:00.020Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"81a9fdba-aaaf-4207-9c2b-102debbe1e8c","timestamp":"2026-03-15T07:35:00.020Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T07:35:00.023Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T07:35:00.057Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T07:35:00.084Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T07:35:04.088Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:36:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:37:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:38:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:39:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:40:00.017Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T07:40:00.020Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"28e2ee52-3c70-4be5-932c-86baf2c0f024","timestamp":"2026-03-15T07:40:00.020Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T07:40:00.023Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T07:40:00.058Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T07:40:00.085Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T07:40:04.090Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:41:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:42:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:43:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:44:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:45:00.017Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T07:45:00.020Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"8d20fe51-0f59-4ac7-a66b-55a6a69440a3","timestamp":"2026-03-15T07:45:00.020Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T07:45:00.023Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T07:45:00.059Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T07:45:00.090Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T07:45:04.095Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:46:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:47:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:48:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:49:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:50:00.017Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T07:50:00.020Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"b6238ea2-3c35-4ecd-bea6-b8e68ca7dfb8","timestamp":"2026-03-15T07:50:00.020Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T07:50:00.023Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T07:50:00.060Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T07:50:00.089Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T07:50:04.095Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:51:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:52:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:53:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:54:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:55:00.018Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T07:55:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"316d4b02-75a8-4a16-a77d-2855a2b09a7a","timestamp":"2026-03-15T07:55:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T07:55:00.024Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T07:55:00.059Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T07:55:00.086Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T07:55:04.092Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:56:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:57:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:58:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T07:59:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:00:00.017Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T08:00:00.020Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"fb8de1ba-017d-4bad-90ee-c8f45b7881f3","timestamp":"2026-03-15T08:00:00.020Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T08:00:00.023Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T08:00:00.057Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T08:00:00.087Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T08:00:04.090Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:01:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:02:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:03:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:04:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:05:00.013Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T08:05:00.015Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"c989947c-aa9b-44d4-b799-d4bf8cb128bb","timestamp":"2026-03-15T08:05:00.015Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T08:05:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T08:05:00.051Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T08:05:00.078Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T08:05:04.083Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:06:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:07:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:08:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:09:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:10:00.016Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T08:10:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"a14995b5-cd4c-4188-a51f-347c0812a2ef","timestamp":"2026-03-15T08:10:00.019Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T08:10:00.022Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T08:10:00.056Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T08:10:00.083Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T08:10:04.088Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:11:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:12:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:13:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:14:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:15:00.008Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T08:15:00.010Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"abeb1673-5379-4b7e-a18d-7f98b0de30cd","timestamp":"2026-03-15T08:15:00.010Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T08:15:00.013Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T08:15:00.046Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T08:15:00.073Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T08:15:04.079Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:16:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:17:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:18:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:19:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:20:00.015Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T08:20:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"ec745a3f-215c-4e98-a438-cbe753a0303c","timestamp":"2026-03-15T08:20:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T08:20:00.022Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T08:20:00.056Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T08:20:00.086Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T08:20:04.090Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:21:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:22:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:23:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:24:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:25:00.017Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T08:25:00.019Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"540e0a0e-9e4d-4343-992a-ca057a91038c","timestamp":"2026-03-15T08:25:00.020Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T08:25:00.023Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T08:25:00.056Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T08:25:00.087Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T08:25:04.093Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:26:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:27:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:28:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:29:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:30:00.016Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T08:30:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"642dcd6d-55a5-49e3-8f28-cf0b877484dd","timestamp":"2026-03-15T08:30:00.019Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T08:30:00.023Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T08:30:00.063Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T08:30:00.091Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T08:30:04.097Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:31:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:32:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:33:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:34:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:35:00.007Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T08:35:00.008Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"4224517c-0480-42a5-8f5e-b958de7be1f1","timestamp":"2026-03-15T08:35:00.008Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T08:35:00.011Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T08:35:00.043Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T08:35:00.070Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T08:35:04.076Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:36:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:37:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:38:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:39:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:40:00.016Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T08:40:00.019Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"b2568a5b-4d1c-4476-bbea-6ea72e65d4d8","timestamp":"2026-03-15T08:40:00.019Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T08:40:00.022Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T08:40:00.055Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T08:40:00.083Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T08:40:04.087Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:41:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:42:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:43:00.013Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:44:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:45:00.007Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T08:45:00.009Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"c39979aa-4fa9-4078-ba65-3d0e0c22e891","timestamp":"2026-03-15T08:45:00.009Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T08:45:00.012Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T08:45:00.046Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T08:45:00.075Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T08:45:04.079Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:46:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:47:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:48:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:49:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:50:00.015Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T08:50:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"a807df25-a4b9-45e1-9e32-016b099a5056","timestamp":"2026-03-15T08:50:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T08:50:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T08:50:00.054Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T08:50:00.082Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T08:50:04.086Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:51:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:52:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:53:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:54:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:55:00.008Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T08:55:00.010Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"994420d2-929a-460d-82cb-b285fbf1812d","timestamp":"2026-03-15T08:55:00.010Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T08:55:00.013Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T08:55:00.051Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T08:55:00.079Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T08:55:04.084Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:56:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:57:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:58:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T08:59:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:00:00.016Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T09:00:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"8f25f02a-1c70-4c14-b96d-1f5a8f7b9b99","timestamp":"2026-03-15T09:00:00.019Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T09:00:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T09:00:00.055Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T09:00:00.084Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T09:00:04.090Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:01:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:02:00.013Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:03:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:04:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:05:00.015Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T09:05:00.019Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"12df5862-3e74-432f-b360-186d9c25c04f","timestamp":"2026-03-15T09:05:00.019Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T09:05:00.023Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T09:05:00.056Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T09:05:00.083Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T09:05:04.087Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:06:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:07:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:08:00.004Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:09:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:10:00.014Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T09:10:00.017Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"2c9622b7-0562-47e1-b0d4-e7fe806f9c29","timestamp":"2026-03-15T09:10:00.017Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T09:10:00.020Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T09:10:00.055Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T09:10:00.083Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T09:10:04.087Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:11:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:12:00.013Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:13:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:14:00.010Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:15:00.008Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T09:15:00.011Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"0767c001-9585-449b-b8a4-e074bf947bcb","timestamp":"2026-03-15T09:15:00.011Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T09:15:00.014Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T09:15:00.046Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T09:15:00.076Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T09:15:04.082Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:16:00.013Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:17:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:18:00.006Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:19:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:20:00.014Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T09:20:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"2f3bdfed-8f7a-4de6-875b-bb4ba3e48f89","timestamp":"2026-03-15T09:20:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T09:20:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T09:20:00.055Z"}
+{"label":"Jellyfin Sync","level":"debug","message":"Updating existing title: The Office","timestamp":"2026-03-15T09:20:00.082Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T09:20:04.087Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:21:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:22:00.013Z"}
+{"errorMessage":"Request failed with status code 404","label":"Image Cache","level":"debug","message":"Something went wrong caching image.","timestamp":"2026-03-15T09:22:21.666Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:23:00.013Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:24:00.003Z"}
+{"label":"Media Request","level":"info","mediaId":3,"message":"Request has an override server: sonarr","requestId":1,"timestamp":"2026-03-15T09:24:43.969Z"}
+{"label":"Notifications","level":"info","message":"Sending notification(s) for MEDIA_AUTO_APPROVED","subject":"Modern Family (2009)","timestamp":"2026-03-15T09:24:43.982Z"}
+{"label":"Media Request","level":"info","mediaId":3,"message":"Sent request to Sonarr","requestId":1,"timestamp":"2026-03-15T09:24:43.995Z"}
+{"label":"Sonarr","level":"info","message":"Updated existing series in Sonarr.","seriesId":9,"seriesTitle":"Modern Family","timestamp":"2026-03-15T09:24:44.193Z"}
+{"label":"Sonarr","level":"debug","message":"Sonarr update details","series":{"added":"2026-03-14T13:53:11Z","airTime":"21:00","alternateTitles":[],"certification":"TV-14","cleanTitle":"modernfamily","ended":true,"firstAired":"2009-09-23T00:00:00Z","genres":["Comedy"],"id":9,"images":[{"coverType":"banner","remoteUrl":"https://artworks.thetvdb.com/banners/text/95011.jpg","url":"/MediaCover/9/banner.jpg?lastWrite=639091459274370109"},{"coverType":"poster","remoteUrl":"https://artworks.thetvdb.com/banners/posters/95011-3.jpg","url":"/MediaCover/9/poster.jpg?lastWrite=639091459276170083"},{"coverType":"fanart","remoteUrl":"https://artworks.thetvdb.com/banners/fanart/original/95011-23.jpg","url":"/MediaCover/9/fanart.jpg?lastWrite=639091459273630119"},{"coverType":"clearlogo","remoteUrl":"https://artworks.thetvdb.com/banners/v4/series/95011/clearlogo/611b4fa960398.png","url":"/MediaCover/9/clearlogo.png?lastWrite=639091459273910115"}],"imdbId":"tt1442437","languageProfileId":1,"lastAired":"2020-04-08T00:00:00Z","monitorNewItems":"all","monitored":true,"network":"ABC (US)","originalLanguage":{"id":1,"name":"English"},"overview":"This mockumentary explores the many different types of a modern family through the stories of a gay couple, comprised of Mitchell and Cameron, and their daughter Lily, a straight couple, comprised of Phil and Claire, and their three kids, Haley, Alex, and Luke, and a multi-ethnic couple, which is comprised of Jay and Gloria, and her son Manny.","path":"/tv/Modern Family","previousAiring":"2010-05-20T01:00:00Z","qualityProfileId":1,"ratings":{"value":8.5,"votes":536250},"rootFolderPath":"/tv","runtime":21,"seasonFolder":true,"seasons":[{"monitored":false,"seasonNumber":0,"statistics":{"episodeCount":0,"episodeFileCount":0,"percentOfEpisodes":0,"releaseGroups":[],"sizeOnDisk":0,"totalEpisodeCount":4}},{"monitored":true,"seasonNumber":1,"statistics":{"episodeCount":24,"episodeFileCount":0,"percentOfEpisodes":0,"previousAiring":"2010-05-20T01:00:00Z","releaseGroups":[],"sizeOnDisk":0,"totalEpisodeCount":24}},{"monitored":false,"seasonNumber":2,"statistics":{"episodeCount":0,"episodeFileCount":0,"percentOfEpisodes":0,"releaseGroups":[],"sizeOnDisk":0,"totalEpisodeCount":24}},{"monitored":false,"seasonNumber":3,"statistics":{"episodeCount":0,"episodeFileCount":0,"percentOfEpisodes":0,"releaseGroups":[],"sizeOnDisk":0,"totalEpisodeCount":24}},{"monitored":false,"seasonNumber":4,"statistics":{"episodeCount":0,"episodeFileCount":0,"percentOfEpisodes":0,"releaseGroups":[],"sizeOnDisk":0,"totalEpisodeCount":24}},{"monitored":false,"seasonNumber":5,"statistics":{"episodeCount":0,"episodeFileCount":0,"percentOfEpisodes":0,"releaseGroups":[],"sizeOnDisk":0,"totalEpisodeCount":24}},{"monitored":false,"seasonNumber":6,"statistics":{"episodeCount":0,"episodeFileCount":0,"percentOfEpisodes":0,"releaseGroups":[],"sizeOnDisk":0,"totalEpisodeCount":24}},{"monitored":false,"seasonNumber":7,"statistics":{"episodeCount":0,"episodeFileCount":0,"percentOfEpisodes":0,"releaseGroups":[],"sizeOnDisk":0,"totalEpisodeCount":22}},{"monitored":false,"seasonNumber":8,"statistics":{"episodeCount":0,"episodeFileCount":0,"percentOfEpisodes":0,"releaseGroups":[],"sizeOnDisk":0,"totalEpisodeCount":22}},{"monitored":false,"seasonNumber":9,"statistics":{"episodeCount":0,"episodeFileCount":0,"percentOfEpisodes":0,"releaseGroups":[],"sizeOnDisk":0,"totalEpisodeCount":22}},{"monitored":false,"seasonNumber":10,"statistics":{"episodeCount":0,"episodeFileCount":0,"percentOfEpisodes":0,"releaseGroups":[],"sizeOnDisk":0,"totalEpisodeCount":22}},{"monitored":false,"seasonNumber":11,"statistics":{"episodeCount":0,"episodeFileCount":0,"percentOfEpisodes":0,"releaseGroups":[],"sizeOnDisk":0,"totalEpisodeCount":18}}],"seriesType":"standard","sortTitle":"modern family","statistics":{"episodeCount":24,"episodeFileCount":0,"percentOfEpisodes":0,"releaseGroups":[],"seasonCount":11,"sizeOnDisk":0,"totalEpisodeCount":254},"status":"ended","tags":[],"title":"Modern Family","titleSlug":"modern-family","tmdbId":1421,"tvMazeId":80,"tvRageId":22622,"tvdbId":95011,"useSceneNumbering":false,"year":2009},"timestamp":"2026-03-15T09:24:44.193Z"}
+{"label":"Sonarr API","level":"info","message":"Executing series search command.","seriesId":9,"timestamp":"2026-03-15T09:24:44.204Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:25:00.012Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T09:25:00.015Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"265a9e0d-8367-4c32-b969-e56c18e396d9","timestamp":"2026-03-15T09:25:00.016Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T09:25:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T09:25:00.058Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T09:25:00.069Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:26:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:27:00.009Z"}
+{"label":"Media Request","level":"info","mediaId":4,"message":"Request has an override server: sonarr","requestId":2,"timestamp":"2026-03-15T09:27:21.384Z"}
+{"label":"Notifications","level":"info","message":"Sending notification(s) for MEDIA_AUTO_APPROVED","subject":"Modern Family (2009)","timestamp":"2026-03-15T09:27:21.397Z"}
+{"label":"Media Request","level":"info","mediaId":4,"message":"Sent request to Sonarr","requestId":2,"timestamp":"2026-03-15T09:27:21.413Z"}
+{"label":"Sonarr","level":"info","message":"Sonarr accepted request","timestamp":"2026-03-15T09:27:22.030Z"}
+{"label":"Sonarr","level":"debug","message":"Sonarr add details","series":{"addOptions":{"ignoreEpisodesWithFiles":true,"ignoreEpisodesWithoutFiles":false,"monitor":"unknown","searchForCutoffUnmetEpisodes":false,"searchForMissingEpisodes":true},"added":"2026-03-15T09:27:21Z","airTime":"21:00","alternateTitles":[],"certification":"TV-14","cleanTitle":"modernfamily","ended":true,"firstAired":"2009-09-23T00:00:00Z","genres":["Comedy"],"id":10,"images":[{"coverType":"banner","remoteUrl":"https://artworks.thetvdb.com/banners/text/95011.jpg","url":"/MediaCover/10/banner.jpg"},{"coverType":"poster","remoteUrl":"https://artworks.thetvdb.com/banners/posters/95011-3.jpg","url":"/MediaCover/10/poster.jpg"},{"coverType":"fanart","remoteUrl":"https://artworks.thetvdb.com/banners/fanart/original/95011-23.jpg","url":"/MediaCover/10/fanart.jpg"},{"coverType":"clearlogo","remoteUrl":"https://artworks.thetvdb.com/banners/v4/series/95011/clearlogo/611b4fa960398.png","url":"/MediaCover/10/clearlogo.png"}],"imdbId":"tt1442437","languageProfileId":1,"lastAired":"2020-04-08T00:00:00Z","monitorNewItems":"all","monitored":true,"network":"ABC (US)","originalLanguage":{"id":1,"name":"English"},"overview":"This mockumentary explores the many different types of a modern family through the stories of a gay couple, comprised of Mitchell and Cameron, and their daughter Lily, a straight couple, comprised of Phil and Claire, and their three kids, Haley, Alex, and Luke, and a multi-ethnic couple, which is comprised of Jay and Gloria, and her son Manny.","path":"/tv/Modern Family","qualityProfileId":1,"ratings":{"value":8.5,"votes":536306},"rootFolderPath":"/tv","runtime":21,"seasonFolder":false,"seasons":[{"monitored":false,"seasonNumber":0},{"monitored":true,"seasonNumber":1},{"monitored":false,"seasonNumber":2},{"monitored":false,"seasonNumber":3},{"monitored":false,"seasonNumber":4},{"monitored":false,"seasonNumber":5},{"monitored":false,"seasonNumber":6},{"monitored":false,"seasonNumber":7},{"monitored":false,"seasonNumber":8},{"monitored":false,"seasonNumber":9},{"monitored":false,"seasonNumber":10},{"monitored":false,"seasonNumber":11}],"seriesType":"standard","sortTitle":"modern family","statistics":{"episodeCount":0,"episodeFileCount":0,"percentOfEpisodes":0,"seasonCount":11,"sizeOnDisk":0,"totalEpisodeCount":0},"status":"ended","tags":[],"title":"Modern Family","titleSlug":"modern-family","tmdbId":1421,"tvMazeId":80,"tvRageId":22622,"tvdbId":95011,"useSceneNumbering":false,"year":2009},"timestamp":"2026-03-15T09:27:22.031Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:28:00.010Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:29:00.006Z"}
+{"label":"Media Request","level":"info","mediaId":5,"message":"Request has an override server: sonarr","requestId":3,"timestamp":"2026-03-15T09:29:02.866Z"}
+{"label":"Notifications","level":"info","message":"Sending notification(s) for MEDIA_AUTO_APPROVED","subject":"Modern Family (2009)","timestamp":"2026-03-15T09:29:02.880Z"}
+{"label":"Media Request","level":"info","mediaId":5,"message":"Sent request to Sonarr","requestId":3,"timestamp":"2026-03-15T09:29:02.890Z"}
+{"label":"Sonarr","level":"info","message":"Sonarr accepted request","timestamp":"2026-03-15T09:29:04.519Z"}
+{"label":"Sonarr","level":"debug","message":"Sonarr add details","series":{"addOptions":{"ignoreEpisodesWithFiles":true,"ignoreEpisodesWithoutFiles":false,"monitor":"unknown","searchForCutoffUnmetEpisodes":false,"searchForMissingEpisodes":true},"added":"2026-03-15T09:29:04Z","airTime":"21:00","alternateTitles":[],"certification":"TV-14","cleanTitle":"modernfamily","ended":true,"firstAired":"2009-09-23T00:00:00Z","genres":["Comedy"],"id":11,"images":[{"coverType":"banner","remoteUrl":"https://artworks.thetvdb.com/banners/text/95011.jpg","url":"/MediaCover/11/banner.jpg"},{"coverType":"poster","remoteUrl":"https://artworks.thetvdb.com/banners/posters/95011-3.jpg","url":"/MediaCover/11/poster.jpg"},{"coverType":"fanart","remoteUrl":"https://artworks.thetvdb.com/banners/fanart/original/95011-23.jpg","url":"/MediaCover/11/fanart.jpg"},{"coverType":"clearlogo","remoteUrl":"https://artworks.thetvdb.com/banners/v4/series/95011/clearlogo/611b4fa960398.png","url":"/MediaCover/11/clearlogo.png"}],"imdbId":"tt1442437","languageProfileId":1,"lastAired":"2020-04-08T00:00:00Z","monitorNewItems":"all","monitored":true,"network":"ABC (US)","originalLanguage":{"id":1,"name":"English"},"overview":"This mockumentary explores the many different types of a modern family through the stories of a gay couple, comprised of Mitchell and Cameron, and their daughter Lily, a straight couple, comprised of Phil and Claire, and their three kids, Haley, Alex, and Luke, and a multi-ethnic couple, which is comprised of Jay and Gloria, and her son Manny.","path":"/tv/Modern Family","qualityProfileId":1,"ratings":{"value":8.5,"votes":536306},"rootFolderPath":"/tv","runtime":21,"seasonFolder":false,"seasons":[{"monitored":false,"seasonNumber":0},{"monitored":true,"seasonNumber":1},{"monitored":false,"seasonNumber":2},{"monitored":false,"seasonNumber":3},{"monitored":false,"seasonNumber":4},{"monitored":false,"seasonNumber":5},{"monitored":false,"seasonNumber":6},{"monitored":false,"seasonNumber":7},{"monitored":false,"seasonNumber":8},{"monitored":false,"seasonNumber":9},{"monitored":false,"seasonNumber":10},{"monitored":false,"seasonNumber":11}],"seriesType":"standard","sortTitle":"modern family","statistics":{"episodeCount":0,"episodeFileCount":0,"percentOfEpisodes":0,"seasonCount":11,"sizeOnDisk":0,"totalEpisodeCount":0},"status":"ended","tags":[],"title":"Modern Family","titleSlug":"modern-family","tmdbId":1421,"tvMazeId":80,"tvRageId":22622,"tvdbId":95011,"useSceneNumbering":false,"year":2009},"timestamp":"2026-03-15T09:29:04.520Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:30:00.013Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T09:30:00.026Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"34a1f6a6-92e2-4446-b941-a30b08f91e2a","timestamp":"2026-03-15T09:30:00.027Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T09:30:00.038Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T09:30:00.078Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T09:30:00.081Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:31:00.006Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:32:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:33:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:34:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:35:00.017Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T09:35:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"5a37cb5c-b7fd-4f80-836d-c813ef8fff2d","timestamp":"2026-03-15T09:35:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T09:35:00.026Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T09:35:00.076Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T09:35:00.081Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:36:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:37:00.013Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:38:00.014Z"}
+{"errorMessage":"Request failed with status code 404","label":"Image Cache","level":"debug","message":"Something went wrong caching image.","timestamp":"2026-03-15T09:38:48.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:39:00.004Z"}
+{"label":"Media Request","level":"info","mediaId":6,"message":"Request has an override server: sonarr","requestId":4,"timestamp":"2026-03-15T09:39:02.030Z"}
+{"label":"Notifications","level":"info","message":"Sending notification(s) for MEDIA_AUTO_APPROVED","subject":"Modern Family (2009)","timestamp":"2026-03-15T09:39:02.043Z"}
+{"label":"Media Request","level":"info","mediaId":6,"message":"Sent request to Sonarr","requestId":4,"timestamp":"2026-03-15T09:39:02.056Z"}
+{"label":"Sonarr","level":"info","message":"Sonarr accepted request","timestamp":"2026-03-15T09:39:02.220Z"}
+{"label":"Sonarr","level":"debug","message":"Sonarr add details","series":{"addOptions":{"ignoreEpisodesWithFiles":true,"ignoreEpisodesWithoutFiles":false,"monitor":"unknown","searchForCutoffUnmetEpisodes":false,"searchForMissingEpisodes":true},"added":"2026-03-15T09:39:02Z","airTime":"21:00","alternateTitles":[],"certification":"TV-14","cleanTitle":"modernfamily","ended":true,"firstAired":"2009-09-23T00:00:00Z","genres":["Comedy"],"id":12,"images":[{"coverType":"banner","remoteUrl":"https://artworks.thetvdb.com/banners/text/95011.jpg","url":"/MediaCover/12/banner.jpg"},{"coverType":"poster","remoteUrl":"https://artworks.thetvdb.com/banners/posters/95011-3.jpg","url":"/MediaCover/12/poster.jpg"},{"coverType":"fanart","remoteUrl":"https://artworks.thetvdb.com/banners/fanart/original/95011-23.jpg","url":"/MediaCover/12/fanart.jpg"},{"coverType":"clearlogo","remoteUrl":"https://artworks.thetvdb.com/banners/v4/series/95011/clearlogo/611b4fa960398.png","url":"/MediaCover/12/clearlogo.png"}],"imdbId":"tt1442437","languageProfileId":1,"lastAired":"2020-04-08T00:00:00Z","monitorNewItems":"all","monitored":true,"network":"ABC (US)","originalLanguage":{"id":1,"name":"English"},"overview":"This mockumentary explores the many different types of a modern family through the stories of a gay couple, comprised of Mitchell and Cameron, and their daughter Lily, a straight couple, comprised of Phil and Claire, and their three kids, Haley, Alex, and Luke, and a multi-ethnic couple, which is comprised of Jay and Gloria, and her son Manny.","path":"/tv/Modern Family","qualityProfileId":1,"ratings":{"value":8.5,"votes":536306},"rootFolderPath":"/tv","runtime":21,"seasonFolder":false,"seasons":[{"monitored":false,"seasonNumber":0},{"monitored":true,"seasonNumber":1},{"monitored":false,"seasonNumber":2},{"monitored":false,"seasonNumber":3},{"monitored":false,"seasonNumber":4},{"monitored":false,"seasonNumber":5},{"monitored":false,"seasonNumber":6},{"monitored":false,"seasonNumber":7},{"monitored":false,"seasonNumber":8},{"monitored":false,"seasonNumber":9},{"monitored":false,"seasonNumber":10},{"monitored":false,"seasonNumber":11}],"seriesType":"standard","sortTitle":"modern family","statistics":{"episodeCount":0,"episodeFileCount":0,"percentOfEpisodes":0,"seasonCount":11,"sizeOnDisk":0,"totalEpisodeCount":0},"status":"ended","tags":[],"title":"Modern Family","titleSlug":"modern-family","tmdbId":1421,"tvMazeId":80,"tvRageId":22622,"tvdbId":95011,"useSceneNumbering":false,"year":2009},"timestamp":"2026-03-15T09:39:02.220Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:40:00.014Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T09:40:00.016Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"ed6aff77-8cef-473a-a018-b0ea678adc5e","timestamp":"2026-03-15T09:40:00.017Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T09:40:00.020Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T09:40:00.053Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T09:40:00.057Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:41:00.013Z"}
+{"label":"Media Request","level":"info","mediaId":7,"message":"Request has an override server: sonarr","requestId":5,"timestamp":"2026-03-15T09:41:26.089Z"}
+{"label":"Notifications","level":"info","message":"Sending notification(s) for MEDIA_AUTO_APPROVED","subject":"Modern Family (2009)","timestamp":"2026-03-15T09:41:26.100Z"}
+{"label":"Media Request","level":"info","mediaId":7,"message":"Sent request to Sonarr","requestId":5,"timestamp":"2026-03-15T09:41:26.110Z"}
+{"label":"Sonarr","level":"info","message":"Sonarr accepted request","timestamp":"2026-03-15T09:41:26.203Z"}
+{"label":"Sonarr","level":"debug","message":"Sonarr add details","series":{"addOptions":{"ignoreEpisodesWithFiles":true,"ignoreEpisodesWithoutFiles":false,"monitor":"unknown","searchForCutoffUnmetEpisodes":false,"searchForMissingEpisodes":true},"added":"2026-03-15T09:41:26Z","airTime":"21:00","alternateTitles":[],"certification":"TV-14","cleanTitle":"modernfamily","ended":true,"firstAired":"2009-09-23T00:00:00Z","genres":["Comedy"],"id":13,"images":[{"coverType":"banner","remoteUrl":"https://artworks.thetvdb.com/banners/text/95011.jpg","url":"/MediaCover/13/banner.jpg"},{"coverType":"poster","remoteUrl":"https://artworks.thetvdb.com/banners/posters/95011-3.jpg","url":"/MediaCover/13/poster.jpg"},{"coverType":"fanart","remoteUrl":"https://artworks.thetvdb.com/banners/fanart/original/95011-23.jpg","url":"/MediaCover/13/fanart.jpg"},{"coverType":"clearlogo","remoteUrl":"https://artworks.thetvdb.com/banners/v4/series/95011/clearlogo/611b4fa960398.png","url":"/MediaCover/13/clearlogo.png"}],"imdbId":"tt1442437","languageProfileId":1,"lastAired":"2020-04-08T00:00:00Z","monitorNewItems":"all","monitored":true,"network":"ABC (US)","originalLanguage":{"id":1,"name":"English"},"overview":"This mockumentary explores the many different types of a modern family through the stories of a gay couple, comprised of Mitchell and Cameron, and their daughter Lily, a straight couple, comprised of Phil and Claire, and their three kids, Haley, Alex, and Luke, and a multi-ethnic couple, which is comprised of Jay and Gloria, and her son Manny.","path":"/tv/Modern Family","qualityProfileId":1,"ratings":{"value":8.5,"votes":536306},"rootFolderPath":"/tv","runtime":21,"seasonFolder":false,"seasons":[{"monitored":false,"seasonNumber":0},{"monitored":true,"seasonNumber":1},{"monitored":false,"seasonNumber":2},{"monitored":false,"seasonNumber":3},{"monitored":false,"seasonNumber":4},{"monitored":false,"seasonNumber":5},{"monitored":false,"seasonNumber":6},{"monitored":false,"seasonNumber":7},{"monitored":false,"seasonNumber":8},{"monitored":false,"seasonNumber":9},{"monitored":false,"seasonNumber":10},{"monitored":false,"seasonNumber":11}],"seriesType":"standard","sortTitle":"modern family","statistics":{"episodeCount":0,"episodeFileCount":0,"percentOfEpisodes":0,"seasonCount":11,"sizeOnDisk":0,"totalEpisodeCount":0},"status":"ended","tags":[],"title":"Modern Family","titleSlug":"modern-family","tmdbId":1421,"tvMazeId":80,"tvRageId":22622,"tvdbId":95011,"useSceneNumbering":false,"year":2009},"timestamp":"2026-03-15T09:41:26.203Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:42:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:43:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:44:00.011Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:45:00.017Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T09:45:00.035Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"ff138db6-137d-4c30-b048-c7a83c6d084f","timestamp":"2026-03-15T09:45:00.036Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T09:45:00.057Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T09:45:00.151Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T09:45:00.156Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:46:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:47:00.015Z"}
+{"errorMessage":"Request failed with status code 404","label":"Image Cache","level":"debug","message":"Something went wrong caching image.","timestamp":"2026-03-15T09:47:40.235Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:48:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:49:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:50:00.013Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T09:50:00.017Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"47711581-826c-447a-9090-1cb32d4a6b7d","timestamp":"2026-03-15T09:50:00.017Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T09:50:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T09:50:00.056Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T09:50:00.059Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:51:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:52:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:53:00.013Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:54:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:55:00.014Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T09:55:00.017Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"39a61dc1-e806-4a94-8ad7-0272bb251f51","timestamp":"2026-03-15T09:55:00.017Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T09:55:00.020Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Shows","timestamp":"2026-03-15T09:55:00.055Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Recently Added Scan Complete","timestamp":"2026-03-15T09:55:00.060Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:56:00.013Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:57:00.013Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:58:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T09:59:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:00:00.013Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T10:00:00.016Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"29f7a085-19db-48a1-9807-7ebbc7cc7f07","timestamp":"2026-03-15T10:00:00.017Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T10:00:00.026Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T10:00:00.041Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T10:00:00.042Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:01:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:02:00.013Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:03:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:04:00.014Z"}
+{"errorMessage":"Request failed with status code 404","label":"Image Cache","level":"debug","message":"Something went wrong caching image.","timestamp":"2026-03-15T10:04:15.928Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:05:00.013Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T10:05:00.017Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"6899bef5-05da-482f-b079-6d4d496c80c4","timestamp":"2026-03-15T10:05:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T10:05:00.021Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T10:05:00.024Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T10:05:00.025Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:06:00.011Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:07:00.011Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:08:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:09:00.011Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:10:00.008Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T10:10:00.011Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"16418dc7-4e81-4b0d-97f3-9b413eb1e728","timestamp":"2026-03-15T10:10:00.011Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T10:10:00.014Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T10:10:00.018Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T10:10:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:11:00.011Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:12:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:13:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:14:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:15:00.013Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T10:15:00.014Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"52c2347e-4a22-4334-8251-5b7a44ab7a5f","timestamp":"2026-03-15T10:15:00.015Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T10:15:00.019Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T10:15:00.025Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T10:15:00.025Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:16:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:17:00.010Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:18:00.003Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:19:00.007Z"}
+{"label":"Media Request","level":"info","mediaId":8,"message":"Request has an override server: radarr","requestId":6,"timestamp":"2026-03-15T10:19:06.851Z"}
+{"label":"Notifications","level":"info","message":"Sending notification(s) for MEDIA_AUTO_APPROVED","subject":"Scream 7 (2026)","timestamp":"2026-03-15T10:19:06.858Z"}
+{"label":"Media Request","level":"info","mediaId":8,"message":"Sent request to Radarr","requestId":6,"timestamp":"2026-03-15T10:19:06.860Z"}
+{"label":"Radarr","level":"info","message":"Radarr accepted request","timestamp":"2026-03-15T10:19:07.204Z"}
+{"label":"Radarr","level":"debug","message":"Radarr add details","movie":{"addOptions":{"addMethod":"manual","ignoreEpisodesWithFiles":false,"ignoreEpisodesWithoutFiles":false,"monitor":"movieOnly","searchForMovie":true},"added":"2026-03-15T10:19:07Z","alternateTitles":[],"certification":"R","cleanTitle":"scream7","collection":{"title":"Scream Collection","tmdbId":2602},"digitalRelease":"2026-03-31T00:00:00Z","folderName":"/movies/Scream 7 (2026)","genres":["Horror","Mystery","Crime"],"hasFile":false,"id":3,"images":[{"coverType":"poster","remoteUrl":"https://image.tmdb.org/t/p/original/jjyuk0edLiW8vOSnlfwWCCLpbh5.jpg","url":"/MediaCover/3/poster.jpg"},{"coverType":"fanart","remoteUrl":"https://image.tmdb.org/t/p/original/hz7TdCrpLLt2Dz7S3PS2HG9rpAO.jpg","url":"/MediaCover/3/fanart.jpg"}],"imdbId":"tt27047903","inCinemas":"2026-02-25T00:00:00Z","isAvailable":false,"keywords":["angry","artificial intelligence (a.i.)","casual","crime spree","killing spree","mask","masked villain","murder","murder mystery","murder spree","reboot","self-referential","sequel","serial killer","slasher","teen horror","whodunit"],"minimumAvailability":"released","monitored":true,"movieFileId":0,"originalLanguage":{"id":1,"name":"English"},"originalTitle":"Scream 7","overview":"When a new Ghostface killer emerges in the quiet town where Sidney Prescott has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, Sidney must face the horrors of her past to put an end to the bloodshed once and for all.","path":"/movies/Scream 7 (2026)","physicalRelease":"2026-08-31T00:00:00Z","popularity":89.8302,"qualityProfileId":1,"ratings":{"imdb":{"type":"user","value":5.9,"votes":23539},"tmdb":{"type":"user","value":5.956,"votes":308},"trakt":{"type":"user","value":6.17076,"votes":814}},"releaseDate":"2026-03-31T00:00:00Z","rootFolderPath":"/movies","runtime":114,"secondaryYearSourceId":0,"sizeOnDisk":0,"sortTitle":"scream 7","statistics":{"movieFileCount":0,"releaseGroups":[],"sizeOnDisk":0},"status":"inCinemas","studio":"Paramount Pictures","tags":[],"title":"Scream 7","titleSlug":"1159559","tmdbId":1159559,"website":"http://www.screammovie.com","year":2026,"youTubeTrailerId":"4g8OciWNJn4"},"timestamp":"2026-03-15T10:19:07.205Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:20:00.016Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T10:20:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"f88a1570-d7be-4dce-a25e-c644006bc527","timestamp":"2026-03-15T10:20:00.021Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T10:20:00.025Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T10:20:00.033Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T10:20:00.033Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:21:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:22:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:23:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:24:00.015Z"}
+{"label":"Media Request","level":"info","mediaId":9,"message":"Request has an override server: radarr","requestId":7,"timestamp":"2026-03-15T10:24:41.095Z"}
+{"label":"Notifications","level":"info","message":"Sending notification(s) for MEDIA_AUTO_APPROVED","subject":"Scream 7 (2026)","timestamp":"2026-03-15T10:24:41.106Z"}
+{"label":"Media Request","level":"info","mediaId":9,"message":"Sent request to Radarr","requestId":7,"timestamp":"2026-03-15T10:24:41.108Z"}
+{"label":"Radarr","level":"info","message":"Radarr accepted request","timestamp":"2026-03-15T10:24:41.261Z"}
+{"label":"Radarr","level":"debug","message":"Radarr add details","movie":{"addOptions":{"addMethod":"manual","ignoreEpisodesWithFiles":false,"ignoreEpisodesWithoutFiles":false,"monitor":"movieOnly","searchForMovie":true},"added":"2026-03-15T10:24:41Z","alternateTitles":[],"certification":"R","cleanTitle":"scream7","collection":{"title":"Scream Collection","tmdbId":2602},"digitalRelease":"2026-03-31T00:00:00Z","folderName":"/movies/Scream 7 (2026)","genres":["Horror","Mystery","Crime"],"hasFile":false,"id":4,"images":[{"coverType":"poster","remoteUrl":"https://image.tmdb.org/t/p/original/jjyuk0edLiW8vOSnlfwWCCLpbh5.jpg","url":"/MediaCover/4/poster.jpg"},{"coverType":"fanart","remoteUrl":"https://image.tmdb.org/t/p/original/hz7TdCrpLLt2Dz7S3PS2HG9rpAO.jpg","url":"/MediaCover/4/fanart.jpg"}],"imdbId":"tt27047903","inCinemas":"2026-02-25T00:00:00Z","isAvailable":false,"keywords":["angry","artificial intelligence (a.i.)","casual","crime spree","killing spree","mask","masked villain","murder","murder mystery","murder spree","reboot","self-referential","sequel","serial killer","slasher","teen horror","whodunit"],"minimumAvailability":"released","monitored":true,"movieFileId":0,"originalLanguage":{"id":1,"name":"English"},"originalTitle":"Scream 7","overview":"When a new Ghostface killer emerges in the quiet town where Sidney Prescott has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, Sidney must face the horrors of her past to put an end to the bloodshed once and for all.","path":"/movies/Scream 7 (2026)","physicalRelease":"2026-08-31T00:00:00Z","popularity":89.8302,"qualityProfileId":1,"ratings":{"imdb":{"type":"user","value":5.9,"votes":23539},"tmdb":{"type":"user","value":5.956,"votes":308},"trakt":{"type":"user","value":6.17076,"votes":814}},"releaseDate":"2026-03-31T00:00:00Z","rootFolderPath":"/movies","runtime":114,"secondaryYearSourceId":0,"sizeOnDisk":0,"sortTitle":"scream 7","statistics":{"movieFileCount":0,"releaseGroups":[],"sizeOnDisk":0},"status":"inCinemas","studio":"Paramount Pictures","tags":[],"title":"Scream 7","titleSlug":"1159559","tmdbId":1159559,"website":"http://www.screammovie.com","year":2026,"youTubeTrailerId":"4g8OciWNJn4"},"timestamp":"2026-03-15T10:24:41.261Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:25:00.012Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T10:25:00.016Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"cd554419-29e5-48ca-842b-e0f5e15caf94","timestamp":"2026-03-15T10:25:00.016Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T10:25:00.019Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T10:25:00.035Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T10:25:00.035Z"}
+{"label":"Media Request","level":"info","mediaId":10,"message":"Request has an override server: radarr","requestId":8,"timestamp":"2026-03-15T10:25:40.419Z"}
+{"label":"Notifications","level":"info","message":"Sending notification(s) for MEDIA_AUTO_APPROVED","subject":"Re/Member: The Last Night (2025)","timestamp":"2026-03-15T10:25:40.424Z"}
+{"label":"Media Request","level":"info","mediaId":10,"message":"Sent request to Radarr","requestId":8,"timestamp":"2026-03-15T10:25:40.426Z"}
+{"label":"Radarr","level":"info","message":"Radarr accepted request","timestamp":"2026-03-15T10:25:40.488Z"}
+{"label":"Radarr","level":"debug","message":"Radarr add details","movie":{"addOptions":{"addMethod":"manual","ignoreEpisodesWithFiles":false,"ignoreEpisodesWithoutFiles":false,"monitor":"movieOnly","searchForMovie":true},"added":"2026-03-15T10:25:40Z","alternateTitles":[],"certification":"R","cleanTitle":"rememberlastnight","collection":{"title":"Re/Member Collection","tmdbId":1481466},"digitalRelease":"2026-01-16T00:00:00Z","folderName":"/movies/Re+Member - The Last Night (2025)","genres":["Horror"],"hasFile":false,"id":5,"images":[{"coverType":"poster","remoteUrl":"https://image.tmdb.org/t/p/original/5MEzNrfvfpSajhSRSA7Jtybu3Jr.jpg","url":"/MediaCover/5/poster.jpg"},{"coverType":"fanart","remoteUrl":"https://image.tmdb.org/t/p/original/gmu4liRCTk5nKSiGL6XHFbsJvD8.jpg","url":"/MediaCover/5/fanart.jpg"}],"imdbId":"tt38219225","inCinemas":"2025-09-05T00:00:00Z","isAvailable":true,"keywords":["based on manga","japanese high school","occult","teen horror"],"minimumAvailability":"released","monitored":true,"movieFileId":0,"originalLanguage":{"id":8,"name":"Japanese"},"originalTitle":"カラダ探し THE LAST NIGHT","overview":"Three years after completing a deadly game, high schoolers trapped in a looping nightmare must survive brutal encounters and unravel a terrifying curse.","path":"/movies/Re+Member - The Last Night (2025)","physicalRelease":"2026-03-04T00:00:00Z","popularity":85.8282,"qualityProfileId":1,"ratings":{"imdb":{"type":"user","value":4.9,"votes":165},"tmdb":{"type":"user","value":4.6,"votes":7},"trakt":{"type":"user","value":5.6087,"votes":23}},"releaseDate":"2026-01-16T00:00:00Z","rootFolderPath":"/movies","runtime":94,"secondaryYearSourceId":0,"sizeOnDisk":0,"sortTitle":"remember the last night","statistics":{"movieFileCount":0,"releaseGroups":[],"sizeOnDisk":0},"status":"released","studio":"Warner Bros. Japan","tags":[],"title":"Re/Member: The Last Night","titleSlug":"1451398","tmdbId":1451398,"website":"https://www.netflix.com/title/82679720","year":2025,"youTubeTrailerId":"Y8yvXoyLPvM"},"timestamp":"2026-03-15T10:25:40.489Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:26:00.005Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:27:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:28:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:29:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:30:00.012Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T10:30:00.016Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"95fb06fe-ad87-4df5-94c9-1222d8285fe0","timestamp":"2026-03-15T10:30:00.017Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T10:30:00.034Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T10:30:00.042Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T10:30:00.043Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:31:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:32:00.006Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:33:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:34:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:35:00.014Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T10:35:00.027Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"6f51515c-3505-4224-9e18-0acabee0f765","timestamp":"2026-03-15T10:35:00.030Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T10:35:00.042Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T10:35:00.052Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T10:35:00.052Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:36:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:37:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:38:00.013Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:39:00.004Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:40:00.010Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T10:40:00.013Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"0b7a0bd5-f63a-4ea5-9fa8-48c4961b0f46","timestamp":"2026-03-15T10:40:00.013Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T10:40:00.018Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T10:40:00.021Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T10:40:00.022Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:41:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:42:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:43:00.021Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:44:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:45:00.014Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T10:45:00.018Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"39781e77-d03e-43d3-b692-ec08188d88cd","timestamp":"2026-03-15T10:45:00.019Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T10:45:00.035Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T10:45:00.042Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T10:45:00.043Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:46:00.010Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:47:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:48:00.004Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:49:00.004Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:50:00.002Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T10:50:00.003Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"3ef64db9-4d2e-42af-a62e-e5b5492b8db9","timestamp":"2026-03-15T10:50:00.003Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T10:50:00.009Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T10:50:00.014Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T10:50:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:51:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:52:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:53:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:54:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:55:00.011Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T10:55:00.014Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"78ed3b62-0c3e-428a-8ef9-a85f5b281a8d","timestamp":"2026-03-15T10:55:00.015Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T10:55:00.018Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T10:55:00.026Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T10:55:00.026Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:56:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:57:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:58:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T10:59:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:00:00.013Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T11:00:00.017Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"0badf527-9564-4ab4-b13b-c45e7a3e2d01","timestamp":"2026-03-15T11:00:00.017Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T11:00:00.024Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T11:00:00.027Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T11:00:00.028Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:01:00.003Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:02:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:03:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:04:00.011Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:05:00.007Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T11:05:00.010Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"76dfca53-d6a3-4e9e-8fed-b43d3e780de2","timestamp":"2026-03-15T11:05:00.010Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T11:05:00.013Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T11:05:00.016Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T11:05:00.016Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:06:00.010Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:07:00.011Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:08:00.011Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:09:00.004Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:10:00.011Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T11:10:00.013Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"8cf19451-f0ba-4a17-bfad-4ebcc9845eaf","timestamp":"2026-03-15T11:10:00.013Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T11:10:00.016Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T11:10:00.021Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T11:10:00.021Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:11:00.011Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:12:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:13:00.010Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:14:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:15:00.011Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T11:15:00.012Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"044b04d9-7f00-4c8a-8326-36890e8fc1ab","timestamp":"2026-03-15T11:15:00.012Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T11:15:00.015Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T11:15:00.018Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T11:15:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:16:00.010Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:17:00.010Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:18:00.010Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:19:00.004Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:20:00.010Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T11:20:00.014Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"9eb4de01-7903-45e8-8bfe-fe7ae75acaa1","timestamp":"2026-03-15T11:20:00.015Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T11:20:00.020Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T11:20:00.025Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T11:20:00.025Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:21:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:22:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:23:00.010Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:24:00.011Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:25:00.009Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T11:25:00.012Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"d5d6ffa9-157a-49ff-be72-bb60418c19b6","timestamp":"2026-03-15T11:25:00.012Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T11:25:00.015Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T11:25:00.019Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T11:25:00.020Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:26:00.011Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:27:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:28:00.010Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:29:00.006Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:30:00.010Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T11:30:00.012Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"6ed2552e-b911-45c9-9c56-c14490a8faed","timestamp":"2026-03-15T11:30:00.012Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T11:30:00.015Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T11:30:00.019Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T11:30:00.019Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:31:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:32:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:33:00.004Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:34:00.005Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:35:00.010Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T11:35:00.014Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"4411c1b5-760f-4b09-9192-5f7d2ed5dd97","timestamp":"2026-03-15T11:35:00.015Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T11:35:00.022Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T11:35:00.031Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T11:35:00.032Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:36:00.010Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:37:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:38:00.010Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:39:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:40:00.007Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T11:40:00.009Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"426e92a0-8faf-4d02-b680-2175ec3bed4f","timestamp":"2026-03-15T11:40:00.010Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T11:40:00.019Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T11:40:00.027Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T11:40:00.028Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:41:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:42:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:43:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:44:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:45:00.008Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T11:45:00.011Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"d8da4c5c-6b0f-46fa-82df-b3939732f681","timestamp":"2026-03-15T11:45:00.011Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T11:45:00.014Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T11:45:00.018Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T11:45:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:46:00.010Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:47:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:48:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:49:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:50:00.008Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T11:50:00.012Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"82880ffa-be2e-419d-b358-33bdb7d2096a","timestamp":"2026-03-15T11:50:00.012Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T11:50:00.016Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T11:50:00.019Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T11:50:00.020Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:51:00.006Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:52:00.010Z"}
+{"errorMessage":"Request failed with status code 404","label":"Image Cache","level":"debug","message":"Something went wrong caching image.","timestamp":"2026-03-15T11:52:42.687Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:53:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:54:00.004Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:55:00.008Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T11:55:00.011Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"97f20080-7dbc-494d-acbc-25d6450f013a","timestamp":"2026-03-15T11:55:00.011Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T11:55:00.014Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T11:55:00.017Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T11:55:00.018Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:56:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:57:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:58:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T11:59:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:00:00.007Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T12:00:00.011Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"48bb1192-e0cf-4888-9d9b-99a5386b25d9","timestamp":"2026-03-15T12:00:00.011Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T12:00:00.014Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T12:00:00.017Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T12:00:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:01:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:02:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:03:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:04:00.003Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:05:00.006Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T12:05:00.007Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"f2bfcf50-a18b-45b7-ba6c-672089292664","timestamp":"2026-03-15T12:05:00.007Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T12:05:00.011Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T12:05:00.014Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T12:05:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:06:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:07:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:08:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:09:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:10:00.006Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T12:10:00.008Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"b109c4db-a69c-4166-95f5-f583a769f55a","timestamp":"2026-03-15T12:10:00.009Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T12:10:00.011Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T12:10:00.015Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T12:10:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:11:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:12:00.006Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:13:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:14:00.006Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:15:00.007Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T12:15:00.009Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"d247d04f-f5c6-4ae9-8e58-037a5e3f1a69","timestamp":"2026-03-15T12:15:00.009Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T12:15:00.012Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T12:15:00.015Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T12:15:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:16:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:17:00.005Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:18:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:19:00.006Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:20:00.009Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T12:20:00.011Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"598d9451-e1a7-4b92-8e22-5321461a1532","timestamp":"2026-03-15T12:20:00.011Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T12:20:00.015Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T12:20:00.017Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T12:20:00.017Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:21:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:22:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:23:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:24:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:25:00.008Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T12:25:00.009Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"9d991a32-e523-4c56-aeaa-a370ee055955","timestamp":"2026-03-15T12:25:00.009Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T12:25:00.012Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T12:25:00.015Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T12:25:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:26:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:27:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:28:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:29:00.011Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:30:00.006Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T12:30:00.009Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"ecf79875-a2a5-4be4-acd1-816cc36ac495","timestamp":"2026-03-15T12:30:00.009Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T12:30:00.012Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T12:30:00.015Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T12:30:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:31:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:32:00.009Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:33:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:34:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:35:00.006Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T12:35:00.010Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"fd8222ec-19a6-4b75-9056-7d3670ac61bf","timestamp":"2026-03-15T12:35:00.011Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T12:35:00.019Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T12:35:00.031Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T12:35:00.032Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:36:00.012Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:37:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:38:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:39:00.006Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:40:00.007Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T12:40:00.010Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"2409573e-356e-4378-b41d-42b315612d59","timestamp":"2026-03-15T12:40:00.010Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T12:40:00.012Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T12:40:00.015Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T12:40:00.015Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:41:00.008Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:42:00.005Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:43:00.006Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:44:00.006Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:45:00.007Z"}
+{"label":"Jobs","level":"info","message":"Starting scheduled job: Jellyfin Recently Added Scan","timestamp":"2026-03-15T12:45:00.008Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Scan starting","sessionId":"03351a0d-28c2-4f40-b2cc-9e913e13eaff","timestamp":"2026-03-15T12:45:00.008Z"}
+{"label":"Jellyfin Sync","level":"info","message":"Beginning to process recently added for library: Movies","timestamp":"2026-03-15T12:45:00.011Z"}
+{"error":401,"label":"Jellyfin API","level":"error","message":"Something went wrong while getting library content from the Jellyfin server: Request failed with status code 401","timestamp":"2026-03-15T12:45:00.014Z"}
+{"errorMessage":"","label":"Jellyfin Sync","level":"error","message":"Sync interrupted","timestamp":"2026-03-15T12:45:00.014Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:46:00.005Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:47:00.003Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:48:00.007Z"}
+{"label":"Jobs","level":"debug","message":"Starting scheduled job: Download Sync","timestamp":"2026-03-15T12:49:00.006Z"}

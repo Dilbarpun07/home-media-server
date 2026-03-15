@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 7
+    },
+    "auditLog": "/app/config/logs/.d2109f103a9d757bc28894d508ee5579a3284e75-audit.json",
+    "files": [
+        {
+            "date": 1773498205179,
+            "name": "/app/config/logs/overseerr-2026-03-15.log",
+            "hash": "361ef600fd83f1391f38b94cdcf0b1b78abaf4893d111fb6fa41ba22c1caae63"
+        }
+    ],
+    "hashType": "sha256"
+}
